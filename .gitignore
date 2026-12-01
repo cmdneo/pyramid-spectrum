@@ -1,0 +1,33 @@
+# Data (downloaded / derived; regenerate with scripts/)
+data/
+*.log
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Rust build output
+target/
+
+# Documents, images, video and binary data are never committed
+*.pdf
+*.pptx
+*.docx
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.npy
+*.npz
+
+# ...except the viewer screenshot shown in the READMEs
+!app/screenshot.png
